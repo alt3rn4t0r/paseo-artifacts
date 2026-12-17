@@ -1,4 +1,4 @@
-Claude Artifacts for Paseo. Claude agents in Paseo get the claude.ai Artifacts tools. An agent can create a page as an artifact, publish new versions of it, read artifacts you own or that are shared with you, list them, delete them, and read and answer their comments.
+This plugin brings Claude Artifacts to Paseo: Claude agents get the claude.ai Artifacts tools. An agent can create a page as an artifact, publish new versions of it, read artifacts you own or that are shared with you, list them, delete them, and read and answer their comments.
 
 ## How it works
 
