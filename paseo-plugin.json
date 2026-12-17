@@ -1,8 +1,11 @@
 {
-  "id": "paseo-artifacts",
+  "id": "claude-artifacts",
   "name": "Claude Artifacts",
-  "description": "Gives Claude agents in Paseo the claude.ai Artifacts tools: create, update, read and delete artifacts",
-  "media": [],
+  "description": "Claude Artifacts in Paseo: Claude agents create, update, read and delete claude.ai artifacts",
+  "media": [
+    "assets/cover.png",
+    "assets/artifact-in-paseo.png"
+  ],
   "requirements": {
     "paseo": ">=0.21.5"
   }
