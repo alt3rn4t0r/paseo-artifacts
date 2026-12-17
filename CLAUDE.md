@@ -1,19 +1,24 @@
-# paseo-artifacts
+# paseo-claude-artifacts
 
 - Paseo plugin: claude.ai Artifacts tools for Claude agents
 - User-facing description: `OVERVIEW.md` · development: `README.md`
 
 ## Development
 
-- Main install `paseo-artifacts` → the repository checkout on `main`
-- Test a worktree as a second install `paseo-artifacts-dev`
-  - `paseo plugin install <worktree> --id paseo-artifacts-dev`
-  - after merge: `paseo plugin remove paseo-artifacts-dev`
+- Main install `claude-artifacts` → the repository checkout on `main`
+- Test a worktree as a second install `claude-artifacts-dev`
+  - `paseo plugin install <worktree> --id claude-artifacts-dev`
+  - after merge: `paseo plugin remove claude-artifacts-dev`
 - Checks: `npm run typecheck`, `npm test`
 - Verify in Claude Code, not by asking the model for tool names
   - `claude --debug-file <log> -p …` → `claude-artifacts` connected
   - tool names are lowercase `mcp__claude-artifacts__*`
-- No client UI → the listing needs no screenshots
+- No client UI; listing images in `assets/`
+  - `cover.png`: rendered from HTML with headless Brave, 2x
+  - `artifact-in-paseo.png`: sample artifact with made-up data in the Paseo browser
+- Name and ID chosen for search "claude artifacts" (2026-12-17)
+  - ID `claude-artifacts`, repo `paseo-claude-artifacts`
+  - before: ID and repo `paseo-artifacts`
 
 ## Decisions
 
