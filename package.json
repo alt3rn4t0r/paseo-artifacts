@@ -1,22 +1,35 @@
 {
   "name": "paseo-artifacts",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "files": [
     "paseo-plugin.json",
     "OVERVIEW.md",
     "OVERVIEW.*.md",
-    "index.server.ts",
-    "index.server.tsx",
-    "server/"
+    "index.server.ts"
   ],
   "scripts": {
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test test/*.test.ts"
   },
   "devDependencies": {
     "@getpaseo/plugin": "0.21.5",
     "@types/node": "^20.9.0",
     "typescript": "^5.9.3",
     "zod": "^4.4.3"
-  }
+  },
+  "description": "Gives Claude agents in Paseo the claude.ai Artifacts tools: create, update, read and delete artifacts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alt3rn4t0r/paseo-artifacts.git"
+  },
+  "homepage": "https://github.com/alt3rn4t0r/paseo-artifacts#readme",
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "claude",
+    "claude-code",
+    "artifacts"
+  ]
 }
