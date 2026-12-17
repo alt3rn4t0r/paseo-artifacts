@@ -15,7 +15,8 @@
   - tool names are lowercase `mcp__claude-artifacts__*`
 - No client UI; listing images in `assets/`
   - `cover.png`: rendered from HTML with headless Brave, 2x
-  - `artifact-in-paseo.png`: sample artifact with made-up data in the Paseo browser
+  - `artifact-in-paseo.png`: sample artifact "Trailhead 2.0 launch" (made-up data) in the Paseo browser, 1440×900
+  - the Paseo app window itself is not in the images (2026-12-17)
 - Name and ID chosen for search "claude artifacts" (2026-12-17)
   - ID `claude-artifacts`, repo `paseo-claude-artifacts`
   - before: ID and repo `paseo-artifacts`
